@@ -1,4 +1,4 @@
-# Award-Winning Website
+# Animated-Gaming-Webiste-Landing-Page
 
 A small, modern single-page marketing website built with React, Vite and Tailwind CSS. This repository contains a responsive, accessible layout with reusable components (Hero, Features, About, Story, Contact, VideoPreview and more) and is intended as a starter / demo project for portfolios or landing pages.
 
