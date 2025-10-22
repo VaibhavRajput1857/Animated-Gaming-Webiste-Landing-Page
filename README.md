@@ -111,5 +111,5 @@ If you make significant structural changes, open an issue first to discuss the d
 
 ## Credits
 
-Built by the project maintainer. This repo is a small demo/starter layout and components collection.
+Built by the Initcore Developer Group . This repo is a small demo/starter layout and components collection.
 
